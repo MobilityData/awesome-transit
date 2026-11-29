@@ -560,6 +560,7 @@ Experimental and production transit hardware.
 - [TripKit](https://github.com/alexander-albers/tripkit) - TripKit is a Swift-library to get data from public transport providers.
 - [KPublicTransport](https://invent.kde.org/libraries/kpublictransport) - A C++ library for accessing realtime public transport data and for performing public transport journey queries.
 - [SkedGo's TripKit SDKs](https://developer.tripgo.com) - Open source SDKs for Android, iOS and React for accessing [SkedGo](https://skedgo.com)'s TripGo API, including trip planning UI components.
+- [hafas (Rust)](https://crates.io/crates/hafas) - [HAFAS](https://de.wikipedia.org/wiki/HAFAS) ReST API Rust client (location search, nearby stops, departure and arrival boards, trips and journey details), with [hafas-sim](https://crates.io/crates/hafas-sim), a fake HAFAS ReST server for tests.
 
 ### Visualizations
 #### GTFS Based Visualizations
