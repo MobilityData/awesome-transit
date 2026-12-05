@@ -589,6 +589,7 @@ Experimental and production transit hardware.
 - [MIT COAXS](http://mittransportanalyst.github.io/) - Co-creative Planning of Transit Corridors using Accessibility-Based Stakeholder Engagement (shows route scenarios using [OpenTripPlanner Analyst](http://www.opentripplanner.org/analyst/)).
 - [MOTIS](https://motis-project.org/) - Intermodal Mobility Information System, global server run by [Transitous.org community](https://transitous.org)
 - [MTA Frequency](http://www.tyleragreen.com/maps/new_york/) - Frequency visualization of subways and buses in New York City built using [Transitland](https://transit.land/).
+- [Pacha](https://github.com/ubica-ecuador/pacha) - Open-source (Apache-2.0) Grafana stack for spatio-temporal dashboards, with live transit examples: [MBTA's GTFS Realtime feeds](https://pacha.ubica.dev/d/gtfs-rt-mbta-fleet), [TriMet's real-time API](https://pacha.ubica.dev/d/trimet-live) and [Helsinki's vehicles over MQTT](https://pacha.ubica.dev/d/hsl-live), read with DuckDB on the server or in the browser and drawn on kepler.gl maps (some on the commercial Kepler Plus panel).
 - [Pantograph](https://pantographapp.com) - A way to explore a transit system in real time.
 - [SEPTA Rail OTP Report](https://apps.phor.net/septa/) - An online on-time performance reporing & drill down tool using GTFS.
 - [Simple Transit Map]([https://transit.chat/simple-transit-map](https://github.com/ioTransit/simple-transit-map)) - An online example of how to host and update a webmap.
