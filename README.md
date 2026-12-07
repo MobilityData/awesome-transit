@@ -561,6 +561,7 @@ Experimental and production transit hardware.
 - [Arrivals LED](https://github.com/jdamcd/arrivals-led) - Python renderer that drives a 128×32 HUB75 LED matrix on a Raspberry Pi to display live transit arrivals.
 - [Bus Tracking GPS](https://github.com/herrdragon/busTrackingGps) - Code for Miami prototype of a cheap open-source solution to track transit buses.
 - [CharlieBoard](https://github.com/tomunderwood99/CharlieBoard) - Open-source MBTA display using WS2812B LEDs on a Raspberry Pi Zero 2W, with real-time vehicle positions, geographically accurate PCB map, and a web control interface.
+- [hvv-anzeiger-go](https://github.com/tboock/hvv-anzeiger-go) - Departure board for Hamburg's HVV network with real-time predictions, delays and cancellations from the Geofox GTI API. ESPHome firmware for ESP32 boards with a built-in display (ESP32-2432S028 "Cheap Yellow Display", Guition JC3248W535) fetches departures on its own; an optional Go backend running in a container adds a web dashboard, a kiosk view and Home Assistant integration. Requires Geofox API credentials, which hvv grants on request. Documentation in German, GPL-3.0.
 - [Train departure Display](https://github.com/chrisys/train-departure-display) - A replica, near real-time, miniature UK railway station train departure sign based upon a Raspberry Pi Zer0.
 
 ### SDKs
