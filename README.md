@@ -526,6 +526,7 @@ Apps people use when taking transit.
 - [sametrain.eu](https://sametrain.eu/en/index.html) - Daily comparison of the fares different European railway ticket sellers (DB, ÖBB, SBB, ČD, PKP Intercity, Trenitalia, Eurostar, Omio, …) charge for the same train, per route and booking lead time. Raw data as CSV under CC BY 4.0 ([Zenodo](https://doi.org/10.5281/zenodo.23669337)).
 - [Robotaxis](https://robotaxis.fyi) - Directory of robotaxi services by city: operating status, service area, airports and booking apps, with every fact cited to a public source. Also offers a free REST API and MCP endpoint.
 - [Punkto](https://punkto.sk/) - Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.
+- [tilaa](https://tilaa.app/) - Journey planner for public transport in Slovenia, built on the country's national open timetable and realtime data: SŽ trains, intercity buses and city buses in 15 towns in one search, with live delays, live bus positions, rail replacement buses and step-free access information for 270 railway stations. Also plans cross-border trains to Croatia and Austria. In 17 languages, free, no account.
 
 #### Native Apps (open source)
 
@@ -553,6 +554,7 @@ Apps people use when taking transit.
 - [Ualabee](https://ualabee.com/company/) - Community driven trip planner with focus on user interaction, users can report anomalies, upload pictures, edit transit data and chat with other passengers.
 - [ÖPNV Navigator](https://navigatorapp.net/)
 - [TripGo](https://tripgo.com/)
+- [tilaa](https://apps.apple.com/app/id6825951655) - iOS journey planner for trains and buses in Slovenia, with live delays, Live Activities on the Lock Screen and Home Screen widgets.
 
 ### Hardware
 
