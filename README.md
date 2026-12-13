@@ -714,6 +714,7 @@ Places to ask questions and find other community resources.
 Blog posts, and reports related to open transit data.
 
 - [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.
+- [Global Transit Fare Atlas (GTFA)](https://doi.org/10.5281/zenodo.25134323) - Source-linked dataset of adult and concession public transport fares in 288 cities across 83 economies (December 2026 snapshot), with fare rules, payment channels, a 2015-2026 tariff panel and affordability indicators based on purchasing power parities and wages. CC BY 4.0 data in CSV and Excel, also on [Hugging Face](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas); browse it city by city at [İndi Bindi](https://ayberkrk.github.io/indi-bindi/?lang=en).
 
 #### Blog posts
 
