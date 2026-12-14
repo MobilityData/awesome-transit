@@ -447,6 +447,7 @@ Places to access collections of GTFS and other transit and multimodal data.
 #### Transit agency data archives
 - [CapMetrics](https://github.com/scascketta/CapMetrics) - Historical vehicle locations for Austin's transit agency (CapMetro). Data is collected by [capmetricsd](https://github.com/scascketta/capmetricsd), a Go daemon.
 - [Bus Observatory API](https://api.busobservatory.org/) - Public archive of real-time data on vehicle movements and status, collected from transit systems around the world.
+- [Dubai Metro Open Data](https://github.com/taza-ae/dubai-metro) - Dubai Metro and Tram lines and stations as GeoJSON and CSV with opening and renaming dates, and monthly trips per station from January 2018, cleaned of the duplicate and partial loads in the Roads and Transport Authority (RTA) files on the Dubai Data portal.
 
 #### National government datasets
 - [National Transit Database (USA)](https://www.transit.dot.gov/ntd) - Information and statistics on the transit systems of the United States, run by the Federal Transit Administration.
