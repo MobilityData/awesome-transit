@@ -530,6 +530,7 @@ Apps people use when taking transit.
 #### Native Apps (open source)
 
 - [Arrivals KMP](https://github.com/jdamcd/arrivals-kmp) - Kotlin Multiplatform live transit arrivals app with macOS toolbar, CLI, and desktop targets. Supports e.g. MTA, TfL, UK National Rail, or any GTFS-RT feed.
+- [Chicago Transit CLI](https://github.com/vayllon301/chicago-transit-cli) - Python command-line tool and MCP (Model Context Protocol) server for CTA 'L' trains and buses, Metra and Divvy. Plans rail trips with transfers and elevator outages, shows arrivals and alerts, and records train positions to measure headways and bunching.
 - [Home Assistant](https://github.com/home-assistant/core/tree/dev/homeassistant/components/gtfs) The General Transit Feed Specification (GTFS) integration was introduced in Home Assistant 0.17, and it's used by 70 active installations.
 - [KDE Itinerary](https://apps.kde.org/itinerary/) - App (Desktop and Android) for planning trips. It can find public transport routes, store them offline, add events to your trips, see the floor plan of train stations, and much more. [Souce Code](https://invent.kde.org/pim/itinerary), [GitHub](https://github.com/KDE/itinerary)
 - [MACS Transit Android App](https://github.com/yeSpud/MACSTransitApp) - A bus tracker app for Android devices for the MACS Transit system in Fairbanks, Alaska. Uses RouteMatch APIs.
