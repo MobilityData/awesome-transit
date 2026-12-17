@@ -546,6 +546,7 @@ Apps people use when taking transit.
 
 #### Native Apps (closed source)
 
+- [TinyBoard](https://tinyboard.nyc) - Real-time NYC transit arrivals for subway, bus, LIRR, Metro-North, ferry and Citi Bike, with Live Activities and widgets.
 - [Transit](http://transitapp.com/)
 - [CityMapper](https://citymapper.com/)
 - [Moovit](http://moovitapp.com/)
