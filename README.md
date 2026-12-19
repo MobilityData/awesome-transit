@@ -526,6 +526,7 @@ Apps people use when taking transit.
 - [sametrain.eu](https://sametrain.eu/en/index.html) - Daily comparison of the fares different European railway ticket sellers (DB, ÖBB, SBB, ČD, PKP Intercity, Trenitalia, Eurostar, Omio, …) charge for the same train, per route and booking lead time. Raw data as CSV under CC BY 4.0 ([Zenodo](https://doi.org/10.5281/zenodo.23669337)).
 - [Robotaxis](https://robotaxis.fyi) - Directory of robotaxi services by city: operating status, service area, airports and booking apps, with every fact cited to a public source. Also offers a free REST API and MCP endpoint.
 - [Punkto](https://punkto.sk/) - Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.
+- [pickthetrain](https://pickthetrain.com/) - Direct trains that cross a border in Europe, built from the railways' official GTFS timetables, with the days each train runs and a door to door comparison with flying. Free, no account, 7 languages, with a JSON API and a list of every source file and its date.
 
 #### Native Apps (open source)
 
