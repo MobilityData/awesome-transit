@@ -546,6 +546,7 @@ Apps people use when taking transit.
 
 #### Native Apps (closed source)
 
+- [Berlin Transit Map](https://apps.dautov.dev/transit-map/) - iPhone app that shows Berlin's U-Bahn, S-Bahn, trams and buses moving on a live map, with departures, delays and a journey planner.
 - [Transit](http://transitapp.com/)
 - [CityMapper](https://citymapper.com/)
 - [Moovit](http://moovitapp.com/)
