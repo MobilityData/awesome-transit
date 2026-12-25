@@ -526,6 +526,7 @@ Apps people use when taking transit.
 - [sametrain.eu](https://sametrain.eu/en/index.html) - Daily comparison of the fares different European railway ticket sellers (DB, ÖBB, SBB, ČD, PKP Intercity, Trenitalia, Eurostar, Omio, …) charge for the same train, per route and booking lead time. Raw data as CSV under CC BY 4.0 ([Zenodo](https://doi.org/10.5281/zenodo.23669337)).
 - [Robotaxis](https://robotaxis.fyi) - Directory of robotaxi services by city: operating status, service area, airports and booking apps, with every fact cited to a public source. Also offers a free REST API and MCP endpoint.
 - [Punkto](https://punkto.sk/) - Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.
+- [WhereTrain (어디GO)](https://www.wheretrain.com/) - Real-time subway train positions and bus arrivals for South Korea: live trains on the line map for the Seoul metropolitan area, timetable-based positions for the Busan, Daegu, Daejeon and Gwangju subways, and bus arrival times nationwide. Korean-language web app with Android and iOS apps.
 
 #### Native Apps (open source)
 
