@@ -550,6 +550,7 @@ Apps people use when taking transit.
 - [CityMapper](https://citymapper.com/)
 - [Moovit](http://moovitapp.com/)
 - [Transit Display](http://transitdisplay.com/) - Multimodal and real-time transit display software.
+- [Transit Scanner – GO](https://harpreetmailsgh.github.io/transit-scanner/) - iOS app for GO Transit riders in the Greater Toronto Area showing live GO Train and Bus departures with platform numbers, trip tracking with a one-stop-before alert, and weekly-downloaded schedules for offline use.
 - [Ualabee](https://ualabee.com/company/) - Community driven trip planner with focus on user interaction, users can report anomalies, upload pictures, edit transit data and chat with other passengers.
 - [ÖPNV Navigator](https://navigatorapp.net/)
 - [TripGo](https://tripgo.com/)
