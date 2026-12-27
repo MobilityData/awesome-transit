@@ -548,6 +548,7 @@ Apps people use when taking transit.
 
 - [Transit](http://transitapp.com/)
 - [CityMapper](https://citymapper.com/)
+- [Hetku](https://hetku.com) - Live map of buses, trams and trolleybuses with departures, trip planning and step by step guidance, for 75 cities in Estonia, Latvia, Lithuania, Finland and the Netherlands.
 - [Moovit](http://moovitapp.com/)
 - [Transit Display](http://transitdisplay.com/) - Multimodal and real-time transit display software.
 - [Ualabee](https://ualabee.com/company/) - Community driven trip planner with focus on user interaction, users can report anomalies, upload pictures, edit transit data and chat with other passengers.
