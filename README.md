@@ -36,6 +36,7 @@ Have something to add or change? Open a [pull request](https://github.com/Mobili
         - [R](#r)
         - [Ruby](#ruby)
         - [Rust](#rust)
+        - [Swift](#swift)
       - [GTFS Converters](#gtfs-converters)
       - [GTFS Data Collection and Maintenance Tools](#gtfs-data-collection-and-maintenance-tools)
       - [GTFS Merge Tools](#gtfs-merge-tools)
@@ -169,6 +170,9 @@ Software that makes it easy to consume GTFS data in a variety of languages.
 
 ##### Rust
 - [gtfs-structure](https://github.com/rust-transit/gtfs-structure) - This crates provides GTFS structures and helpers to read GTFS archives.
+
+##### Swift
+- [LocomoSwift](https://github.com/RailMapiOS/LocomoSwift) - Swift package that parses GTFS Static feeds and decodes GTFS Realtime on iOS, macOS, Linux, and Android.
 
 #### GTFS Converters
 
