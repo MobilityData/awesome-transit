@@ -714,6 +714,7 @@ Places to ask questions and find other community resources.
 Blog posts, and reports related to open transit data.
 
 - [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.
+- [Airport to City Fares](https://github.com/mimzyflow/airport-city-fares) - CSV of 86 official fares from 41 airports to the city centre in 23 countries, each with its source link. CC BY 4.0. Browsable on [CEMAtlas](https://cematlas.com/tools/airport-fares).
 
 #### Blog posts
 
