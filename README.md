@@ -664,6 +664,7 @@ Experimental and production transit hardware.
 - [OpenStationMap](https://openstationmap.org/#17/52.51022/13.43477/8.8/55) - Displays indoors of public transport stations (including rails and platforms).
 - [gbfs R package](https://github.com/simonpcouch/gbfs) - Functions to interface with GBFS feeds in R, allowing users to save and accumulate tidy .rds datasets for specified cities/bikeshare programs.
 - [TrainRouter](https://trainrouter.com/) - Interactive world atlas of 744 notable train routes (high-speed, scenic and night trains) with facts and photos for each route; the underlying data is open (CC BY 4.0).
+- [Michigan Public Transit Lines](https://www.google.com/maps/d/edit?mid=1TIJN0wKy1B98RP0ZnKbBW5l8cSv0_l4&usp=sharing) - Map of all public transport lines in the US state of Michigan including intercity rail, intercity bus, urban bus, and rural bus lines.
 
 ### Agency Tools
 
