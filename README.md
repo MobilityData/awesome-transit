@@ -714,6 +714,7 @@ Places to ask questions and find other community resources.
 Blog posts, and reports related to open transit data.
 
 - [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.
+- [AirHub Open Data](https://github.com/hmmh180909-netizen/airhub-open-data) - Open JSON dataset (CC BY 4.0, checked 2026-12-25) of airport-to-city ground transfer options for 30 major airports: 347 modes (train, bus, taxi, rideshare, van) with day/night fares, first/last times, official free Wi-Fi SSIDs, arrival notes in 4 languages and 377 official source links, plus an MIT-licensed embeddable widget. Live viewer: https://arrivaltools.com/en/airports/
 
 #### Blog posts
 
