@@ -553,6 +553,7 @@ Apps people use when taking transit.
 - [Ualabee](https://ualabee.com/company/) - Community driven trip planner with focus on user interaction, users can report anomalies, upload pictures, edit transit data and chat with other passengers.
 - [ÖPNV Navigator](https://navigatorapp.net/)
 - [TripGo](https://tripgo.com/)
+- [Leidaro](https://leidaro.com) - European real-time transit app.
 
 ### Hardware
 
